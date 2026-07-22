@@ -1,0 +1,37 @@
+<%- include("partials/header", {
+    title: "Programming Resources",
+    heading: "Programming Resources",
+    subtitle: "Live Data from an API and a Node Package"
+}) %>
+
+<%- include("partials/nav") %>
+
+<main>
+
+<section>
+    <h2>Programming Joke</h2>
+
+    <article>
+        <h3><%= joke.setup %></h3>
+        <p><%= joke.punchline %></p>
+    </article>
+
+    <p><strong>Web API:</strong> Official Joke API</p>
+</section>
+
+<section>
+    <h2>Random Developer Profile</h2>
+
+    <article>
+        <p><strong>Name:</strong> <%= developer.name %></p>
+        <p><strong>Job Title:</strong> <%= developer.job %></p>
+        <p><strong>Email:</strong> <%= developer.email %></p>
+        <p><strong>City:</strong> <%= developer.city %></p>
+    </article>
+
+    <p><strong>Node Package:</strong> @faker-js/faker</p>
+</section>
+
+</main>
+
+<%- include("partials/footer") %>

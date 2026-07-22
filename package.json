@@ -1,0 +1,17 @@
+{
+  "name": "hw4_express",
+  "version": "1.0.0",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@faker-js/faker": "...",
+    "ejs": "...",
+    "express": "..."
+  }
+}
